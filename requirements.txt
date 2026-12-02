@@ -1,0 +1,5 @@
+numpy>=1.24
+opencv-python>=4.7
+tensorflow>=2.15     # training + recognition only; the solver and vision tests do not need it
+matplotlib>=3.7
+pytest>=7

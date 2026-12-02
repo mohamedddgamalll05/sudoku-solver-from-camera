@@ -1,0 +1,9 @@
+{
+  "mnist_test_accuracy": 0.992,
+  "mnist_test_loss": 0.0243,
+  "epochs": 5,
+  "train_seconds": 1073.6,
+  "final_train_accuracy": 0.9695,
+  "tensorflow": "2.15.0",
+  "note": "MNIST test set is held out from training; it measures handwritten-digit accuracy only."
+}
