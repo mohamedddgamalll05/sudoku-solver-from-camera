@@ -70,4 +70,4 @@ CI (`.github/workflows/tests.yml`) runs the solver and vision tests on every pus
 - **Code:** MIT. See `LICENSE`.
 - **MNIST** (LeCun, Cortes & Burges) is downloaded at training time and not redistributed.
 - **Sample puzzle:** a widely reproduced example Sudoku (public domain).
-- This repository was refactored from the original course notebook with AI assistance (Claude), as disclosed in `CHANGELOG.md`.
+- This repository was refactored from the original course notebook with AI assistance, as disclosed in `CHANGELOG.md`.

@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12 — Portfolio release (AI-assisted refactor)
-The changes below were made with AI assistance (Claude) and reviewed against the original notebook.
+The changes below were made with AI assistance and reviewed against the original notebook.
 - Split the notebook into modules: `vision.py` (OpenCV stages), `recognition.py` (CNN) and `solver.py` (pure Python, no CV dependencies).
 - **Bug fix:** the notebook warned when the recognised givens broke Sudoku rules but solved anyway. `solve()` now rejects such boards.
 - The solver no longer mutates its input; it returns a solved copy plus statistics.
